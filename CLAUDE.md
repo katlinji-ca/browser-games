@@ -8,13 +8,18 @@ A collection of browser games built as single self-contained HTML files. Each fi
 
 ## GitHub Workflow
 
-After every code change, always commit with a descriptive message and push:
+**Commit and push after every meaningful unit of work** — new features, bug fixes, new files, and significant edits all warrant their own commit. Never leave work uncommitted. The goal is that the GitHub repo always reflects the current state so no progress is ever lost.
 
 ```bash
 git add <file>
-git commit -m "description of change"
+git commit -m "short description of what changed and why"
 git push
 ```
+
+Commit message rules:
+- Use present tense, imperative mood ("add", "fix", "update" — not "added" or "adding")
+- Be specific: `fix snake collision when hitting bottom wall` not `fix bug`
+- One logical change per commit — don't bundle unrelated edits
 
 Remote: https://github.com/katlinji-ca/browser-games
 Git identity: `user.email = kellypop@live.com`, `user.name = katlinji-ca`
